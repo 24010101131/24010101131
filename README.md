@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm 24010101131 👋</h1>
+<h1 align="center">Hi, I'm Hepin Kapuriya 👋</h1>
 
 <p align="center">
   <strong>Exploring web technologies, computer science, and machine learning</strong><br>
